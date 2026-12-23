@@ -1,6 +1,6 @@
 # Hi, I'm Wilkenson 👋
 
-Software engineer. I build and maintain backend services and APIs, with a focus on secure code and reliable systems.
+Software engineer. I build and maintain backend services, with a focus on secure code and reliable systems.
 
 Proficient in agile methods and solving the right problems.
 
