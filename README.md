@@ -1,21 +1,20 @@
 # Hi, I'm Wilkenson 👋
 
-Software engineer based in **<City, Country>**. I build web apps and IoT systems with Python and JavaScript, and I'm learning system design in public.
+Software engineer. I build and maintain backend services and APIs, with a focus on secure code and reliable systems.
 
-## What I'm working on
-- 🧠 **[EngReview](https://github.com/wilkensonio/review)**: an interactive system-design study site with animated lessons and practice questions
-- 💸 **[pnetfinance](https://github.com/wilkensonio/pnetfinance)**: <one line on what it does>
-- 🎬 **[webflyx](https://github.com/wilkensonio/webflyx)**: <one line on what it does>
+Proficient in agile methods and solving the right problems.
 
-## Open source
-- Contributed <what> to [kubeflow/website](https://github.com/kubeflow/website) (docs fix, PR link)
+Use Claude with effective prompting to raise test coverage and debug more efficiently.
+
+- AWS Certified Cloud Practitioner
 
 ## Stack
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
 ## Contact
-[LinkedIn](https://linkedin.com/in/wilkenson-hilarion) · <email> · <website>
+[LinkedIn](https://www.linkedin.com/in/wilkensonh2)
