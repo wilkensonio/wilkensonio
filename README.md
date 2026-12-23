@@ -4,8 +4,6 @@ Software engineer. I build and maintain backend services, with a focus on secure
 
 Proficient in agile methods and solving the right problems.
 
-Use Claude with effective prompting to raise test coverage and debug more efficiently.
-
 - AWS Certified Cloud Practitioner
 
 ## Stack
